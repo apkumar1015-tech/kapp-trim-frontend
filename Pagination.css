@@ -1,0 +1,61 @@
+.pagination-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: "Inter", sans-serif;
+}
+
+.page-size-selector select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  font-size: 14px;
+  color: #374151;
+  outline: none;
+  cursor: pointer;
+}
+
+.page-numbers {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.page-btn,
+.nav-btn {
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  font-size: 14px;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.page-btn:hover,
+.nav-btn:hover {
+  background-color: #f3f4f6;
+  color: #2563eb;
+}
+
+.page-btn.active {
+  background-color: #1e1e2d;
+  color: white;
+  font-weight: 600;
+}
+
+.page-btn:disabled,
+.nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-info {
+  color: #6b7280;
+  font-size: 14px;
+}
